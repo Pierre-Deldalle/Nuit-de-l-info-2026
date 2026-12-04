@@ -2,7 +2,6 @@
 
 > **Ce que l'IA fera de nous, je l'ai vu…**
 
-
 Site narratif réalisé pendant la **Nuit de l'Info 2026** (3–4 décembre 2026), à l'IUT du Littoral Côte d'Opale, à Calais.
 
 Une nuit de 2026, en pleine Nuit de l'Info, un étudiant est envoyé par erreur en **2046** par une IA un peu trop fière de son œuvre. Il n'y reste que peu de temps, mais assez pour découvrir ce que l'intelligence artificielle a fait du monde. Revenu à 6 heures du matin dans la même salle, il raconte ce qu'on lui a appris là-bas : le beau, le prix à payer, et ce qu'il nous reste à décider.
@@ -10,10 +9,23 @@ Une nuit de 2026, en pleine Nuit de l'Info, un étudiant est envoyé par erreur 
 Le visiteur ne lit pas une page d'information : il écoute un **rescapé** lui raconter vingt ans d'avenir, réplique après réplique, dans des décors qui changent avec chaque phrase.
 
 > https://rescape-de-2046.netlify.app
+
+## Aperçu
+
+![L'accueil, façon menu de jeu, avec le rescapé](docs/captures/accueil.webp)
+
+![Chapitre 0 : la salle de l'IUT, à 3 h du matin, et l'affiche de Super Synave](docs/captures/chapitre-0.webp)
+
+<p align="center">
+  <img src="docs/captures/chapitres.webp" width="49%" alt="Choisir le chapitre : une fenêtre par époque">
+  <img src="docs/captures/options.webp" width="49%" alt="La page Options et ses photos scotchées">
+</p>
+
 ---
 
 ## Sommaire
 
+- [Aperçu](#aperçu)
 - [L'expérience](#lexpérience)
 - [Les chapitres](#les-chapitres)
 - [Les pages du site](#les-pages-du-site)
